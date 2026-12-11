@@ -1,7 +1,7 @@
 {
   "app": "euroleague-balance",
   "version": 1,
-  "exported": "2026-12-04T03:57:09.367Z",
+  "exported": "2026-12-11T19:05:03.815Z",
   "games": [
     {
       "team": "Hapoel Tel Aviv",
@@ -242,6 +242,14 @@
       "result": "L",
       "score": "64-89",
       "date": "2026-12-03"
+    },
+    {
+      "team": "Hapoel Tel Aviv",
+      "opponent": "Villeurbanne",
+      "location": "H",
+      "result": "W",
+      "score": "110-81",
+      "date": "2026-12-10"
     }
   ]
 }
