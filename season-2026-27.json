@@ -1,7 +1,7 @@
 {
   "app": "euroleague-balance",
   "version": 1,
-  "exported": "2026-12-15T22:43:15.121Z",
+  "exported": "2026-12-18T09:13:37.722Z",
   "games": [
     {
       "team": "Hapoel Tel Aviv",
@@ -274,6 +274,22 @@
       "result": "L",
       "score": "77-93",
       "date": "2026-12-15"
+    },
+    {
+      "team": "Hapoel Tel Aviv",
+      "opponent": "Žalgiris",
+      "location": "H",
+      "result": "L",
+      "score": "109-110",
+      "date": "2026-12-17"
+    },
+    {
+      "team": "Maccabi Tel Aviv",
+      "opponent": "Fenerbahçe",
+      "location": "A",
+      "result": "L",
+      "score": "85-98",
+      "date": "2026-12-17"
     }
   ]
 }
